@@ -1,0 +1,109 @@
+body {
+   margin: 0;
+   /* 안에 여백 */
+   font-family: 'Nanum Gothic', sans-serif;
+}
+
+a {
+  text-decoration: none;
+/* a링크로 된 밑줄은 제거 */
+color: white;
+}
+.navbar {
+  display: flex;
+  /* Container이 수직 수평으로 쌓인다 */
+  justify-content: space-between;
+  /* 브라우저 사이와 함께 주위의 콘텐츠 항목의 공간을 배포하는 방법속성 */
+  align-items: center;
+  /* div 요소의 모든 항목에 대한 정렬을 가운데로 맞춘다 */
+  background-color: #3849aa;
+  padding: 8px 12px;
+  /* 아무것도 안적어주면 위아래 8px 양 옆 12px */
+}
+
+.navbar__logo {
+  font-size: 24px;
+  color: white;
+}
+
+.navbar__logo i {
+  color: #ff8a80;
+}
+
+.navbar__menu {
+  display: flex;
+  list-style: none;
+  /* .온점을 없앤다  */
+  padding-left: 0;
+}
+
+.navbar__menu li {
+  padding: 8px 12px;
+  /* spacing을 넣는다 */
+}
+
+.navbar__menu li:hover {
+  background-color: #ff8a80;
+  border-radius: 4px;
+}
+
+.navbar__icons {
+  display: flex;
+  list-style: none;
+  padding-left: 0;
+  color: white;
+}
+
+.navbar__icons i {
+  padding: 8px 12px;
+  font-size: 24px;
+}
+.navbar__toogleBtn {
+  display: none;
+  /* 기본화면에서는 안보이게 하고 싶다. */
+  position: absolute;
+  /* 화면에서 나와서 독립적으로 주는 것 */
+  right: 32px;
+  font-size: 24px;
+  color: #ff8a80;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    /* 화면 크기가 줄어들면 열로 만들어진다. */
+    align-items: flex-start;
+    /* 왼쪽으로부터 시작하게 */
+    padding: 8px 24px;
+  }
+  .navbar__menu {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    /* 너비가 작기 때문에 align-items를 해줘도 안바뀐다. 그래서 추가 */
+    
+  }
+  .navbar__menu li {
+    width: 100%;
+    text-align: center;
+  }
+  .navbar__icons {
+    display: none;
+    justify-content: center;
+    /* 중간 정렬 */
+    width: 100%;
+  }
+
+  .navbar__toogleBtn{
+    display: block;
+    /* 조건이 충족 될 때 보이게 한다. */
+  }
+
+  .navbar__menu.active,
+  .navbar__icons.active {
+    display: flex;
+  }
+
+
+}
