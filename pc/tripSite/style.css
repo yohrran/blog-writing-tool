@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+}
+
+a { 
+  text-decoration: none;
+  color: black;
+}
+
+li {
+  color:black;
+}
+
+img {
+  width: 80%;
+  border-radius: 15%;
+}
+
+.nav_header { 
+  display: flex;
+  background-color: #ffe082;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.navbar i {
+  font-size: 30px;
+  margin: 6px 15px;
+  color: #6200ea;
+}
+
+.nav_menu { 
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  color: rgb(2, 1, 1);
+
+}
+
+.nav_menu li {
+  margin: 10px;
+}
+
+.nav_menu li:hover {
+  background-color: cadetblue;
+  border-radius: 10%;
+}
+
+.nav_button {
+  width: 70px;
+  height: 35px;
+  margin: 15px;
+  color: black;
+}
+
+.nav_button:hover { 
+  background-color: green;
+  border-radius: 20%;
+}
+
+.header_title {
+  text-align: center;
+  font-size: 70px;
+  background-color: #ffe082;
+  margin: 0;
+}
+
+.wrapper {
+  display: grid;
+  margin: 30px;
+  grid-template-columns: 500px 500px;
+  grid-template-rows: 300px 300px;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+.wrapper h4 {
+  color: black;
+}
+
+.wrapper_me p {
+  color: black;
+  font-size: 26px;
+}
+
+.middle_title {
+  text-align: center;
+  font-size: 4em;
+}
+
+.third_section {
+  text-align: center;
+}

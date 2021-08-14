@@ -7,7 +7,7 @@ body {
 a {
   text-decoration: none;
 /* a링크로 된 밑줄은 제거 */
-color: white;
+  color: white;
 }
 .navbar {
   display: flex;
