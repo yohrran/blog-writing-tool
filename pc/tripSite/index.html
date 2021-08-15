@@ -6,7 +6,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <script src="https://kit.fontawesome.com/38203a6f84.js" crossorigin="anonymous"></script>
   <title>John's TripSite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="./img/4.PNG">
 </head>
 <body>
   <header class="nav_header">
@@ -14,11 +18,13 @@
     <i><a href="#"><i class="fas fa-plane-departure"></i></a></i>
     <ul class="nav_menu">
       <li><a href="#">Home</a></li>
-      <li><a href="#">About</a></li>
+      <li class="right_now"><a href="#">About</a></li>
       <li><a href="#">Blog</a></li>
       <li><a href="#">Contact</a></li>
     </ul>
-    <button class="nav_button" type="button"><a href="#">JOIN</a></button>
+    <a class="nav_down_tag" href="#">
+      <div>JOIN NEWSLETTER</div>
+    </a>
   </nav>
 </header>
 <h1 class="header_title">About Me</h1>
@@ -39,18 +45,51 @@
 
     <h1 class="middle_title">Whar readers say about <br> my travel<br>recommendations</h1>
 
+    <div class="profile">
+      <img src="./img/6.jpeg" alt="">
+      <div>
+        <h5>아시아 중에선 말레이시아와 싱가포르가 제일 좋았어요
+        역시 더운나라가 딱이에요</h5>
+        <p>애옹이</p>
+      </div>
+      <img src="./img/7.jpeg" alt="">
+      <div>
+        <h5>중국과 일본을 다녀왔는데.. 일본에 친구들이 많았어요
+        일본 스시가 그립군요</h5>
+        <p>먀옹이</p>
+      </div>
+    </div>
+
+    <div class="profile">
+      <img src="./img/8.jpeg" alt="">
+      <div>
+        <h5>유럽을 다녀왔었는데 돈이 없어서 케밥만 먹었어요
+        근데 케밥이 싸면서도 영양만점..꼭 유럽케밥 먹어요</h5>
+        <p>야옹이</p>
+      </div>
+      <img src="./img/9.jpeg" alt="">
+      <div>
+        <h5>한식이 최고..한식만한 음식이 없답니다 한식드세요 한식 한식이 최고야!
+        </h5>
+        <p>떼껄룩</p>
+      </div>
+    </div>
+
     <section class="third_section">
       <h6>Subscribe to My Newsletter</h6>
-      <h1>Ready to trabel the <br>world?</h1>
-      <form action="">
+      <h1>Ready to travel the <br>world?</h1>
+      <form action="" class="third_form">
         <input type="text" placeholder="Email address">
         <button>SUBSCRIBE</button>
       </form>
     </section>
   <footer>
-    <i><a href="#"></a></i>
-    <div></div>
-    <ul>
+    <i><a href="#"><i class="fas fa-plane-departure"></i></a></i>
+
+    <p class="footer_p">여행(旅行, 문화어: 려행, 영어: Trip, Travel)은 일이나 유람을 목적으로 다른 고장이나 외국에 가는 일이나, 자기 거주지를 떠나 객지로 가는 일, 다른 고장이나, 다른 국가에 가는 일 등을 말한다.[1] 그리고 여행은 비교적으로 멀리 있는 지역 간 사람들의 움직임을 말한다. 그 움직임은 걷거나, 자전거를 타거나, 차량이나 기차, 보트, 버스, 비행기 등의 다양한 교통수단을 이용해 오고가는 것을 말한다. 또한 짐을 가지고 갈 수도 있고, 짐 없이 갈 수도 있다.</p>
+    
+    <ul class="footer_links">
+      <h1>Helful Links</h1>
       <li><a href="#">Home</a></li>
       <li><a href="#">About</a></li>
       <li><a href="#">News&Blog</a></li>
@@ -58,19 +97,21 @@
       <li><a href="#">Sitemap</a></li>
     </ul>
 
-    <ul>
+    <ul class="footer_links">
+      <h1>Legal Documents</h1>
       <li><a href="#">Terms & Conditions</a></li>
       <li><a href="#">Privacy Policy</a></li>
     </ul>
 
-    <ul>
-      <li></li>
-      <li><a href=""><i></i></a></li>
-      <li><a href=""><i></i></a></li>
-      <li><a href=""><i></i></a></li>
-      <li><a href=""><i></i></a></li>
-    </ul>
   </footer>
+
+  <div class="last">
+  <p>@2021 Twenty Something Teavle. All rights reserved.</p>
+  <ul class="last_icons">
+    <li><a href=""><i class="fab fa-facebook-square"></i></a></li>
+    <li><a href=""><i class="fab fa-instagram-square"></i></a></li>
+  </ul>
+</div>
 
 </body>
 </html>
