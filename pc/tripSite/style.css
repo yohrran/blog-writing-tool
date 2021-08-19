@@ -1,5 +1,6 @@
 body {
   margin: 0;
+  font-family: 'Montserrat', sans-serif;
 }
 
 a { 
@@ -22,10 +23,8 @@ p {
   width: 100%;
 }
 
-.navbar i {
-  font-size: 30px;
-  margin: 15px 15px;
-  color: #351E15;
+.navbar img{
+  margin-top: 23px;
 }
 
 .nav_menu { 
@@ -56,15 +55,17 @@ p {
 }
 
 .nav_down_tag div {
+  position: relative;
+  left: 450px;
   padding: 10px;
   border: 1px solid black;
-  margin-left: 400px;
+  border-radius: 8%;
 }
 
 .nav_down_tag div:hover { 
-  padding-left: 100px;
-  transition: all .3s linear;
-  background-color: yellow;
+  background-color: #8d7b74;
+  transition: all .5s linear;
+  color: white
 }
 
 .header_title {
@@ -132,6 +133,7 @@ p {
 
 .third_section h6 {
   padding-top: 30px;
+  color: #8d7b74;
 }
 
 .third_section h1 {
@@ -151,6 +153,15 @@ p {
 .third_form button {
   height: 45px;
   font-size: 14px;
+  background-color: #FAF4F1;
+  border: 1px solid black;
+  border-radius: 8%;
+}
+
+.third_form button:hover { 
+  background-color: #8d7b74;
+  transition: all .1s linear;
+  color: white;
 }
 
 footer {
@@ -160,10 +171,9 @@ footer {
   justify-content: space-between;
 }
 
-footer i {
-  font-size: 50px;
-  margin-left: 10px;
-  margin-top: 8px;
+footer img{
+  margin-left: 15px;
+  margin-top: 20px;
 }
 
 .footer_p {
@@ -181,9 +191,14 @@ footer i {
   color: #8d7b74;
 }
 
+.footer_links li a:hover {
+  color: #351E15;
+}
+
 .last {
   display: flex;
   justify-content: space-between;
+  margin-bottom: 20px;
 }
 
 .last p {
@@ -195,10 +210,11 @@ footer i {
 .last_icons {
   display: flex;
   list-style: none;
-  font-size: 40px;
+  font-size: 20px;
   margin: 0;
 }
 
-.last_icons li {
-  margin-right: 30px;
+.last_icons li a{
+  color: black;
+  margin-right: 15px;
 }
