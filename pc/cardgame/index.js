@@ -7,6 +7,7 @@ let colorCopy = colors.concat(colors);
 let shuffled = [];
 let clicked = [];
 let complited = [];
+let clickable = false;
 
 function shuffle() {
   for (let i = 0; colorCopy.length > 0; i += 1) {
@@ -42,33 +43,49 @@ function lookCard() {
     document.querySelectorAll(".card").forEach((card) => {
       card.classList.remove("flipped");
     });
+    clickable = true;
   }, 5000);
 }
 
 function onClickCard() {
+  if (!clickable || complited.includes(this) || clicked[0] === this) {
+    return;
+  }
   this.classList.toggle("flipped");
   clicked.push(this);
-
   if (clicked.length !== 2) {
     return;
   }
 
-  if (
-    clicked[0].querySelector(".card-back").style.backgroundColor ===
-    clicked[1].querySelector(".card-back").style.backgroundColor
-  ) {
+  const firstBackColor =
+    clicked[0].querySelector(".card-back").style.backgroundColor;
+  const secondBackColor =
+    clicked[1].querySelector(".card-back").style.backgroundColor;
+
+  if (firstBackColor === secondBackColor) {
     complited.push(clicked[0]);
     complited.push(clicked[1]);
     clicked = [];
-    return;
+    if (complited.length !== total) {
+      return;
+    }
+    setTimeout(() => {
+      alert("축하합니다!");
+      resetGame();
+    }, 1000);
   }
+  clickable = false;
 
-  clicked[0].classList.remove("flippend");
-  clicked[1].classList.remove("flippend");
-  clicked = [];
+  setTimeout(() => {
+    clicked[0].classList.remove("flipped");
+    clicked[1].classList.remove("flipped");
+    clicked = [];
+    clickable = true;
+  }, 500);
 }
 
 function startGame() {
+  clickable = false;
   shuffle();
   for (let i = 0; i < total; i += 1) {
     const card = createCard(i);
@@ -78,3 +95,11 @@ function startGame() {
   lookCard();
 }
 startGame();
+
+function resetGame() {
+  $wraaper.innerHTML = "";
+  colorCopy = colors.concat(colors);
+  shuffled = [];
+  complited = [];
+  startGame();
+}
